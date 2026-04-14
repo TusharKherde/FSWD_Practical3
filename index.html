@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatBot Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chatbot-container">
+        <div class="chatbot-header">
+            <h1>🤖 ChatBot Assistant</h1>
+            <p>Ask me anything!</p>
+        </div>
+
+        <div class="chatbot-messages" id="chatMessages">
+            <div class="message bot-message">
+                <span>Hello! 👋 I'm your ChatBot Assistant. Ask me any questions and I'll try to help you. You can ask about general knowledge, trivia, or just have a conversation!</span>
+            </div>
+        </div>
+
+        <div class="chatbot-input-area">
+            <input 
+                type="text" 
+                id="userInput" 
+                placeholder="Type your question here..." 
+                class="chat-input"
+            >
+            <button id="sendBtn" class="send-btn">Send</button>
+        </div>
+
+        <div class="api-info">
+            <small>💡 Using Free APIs: Hugging Face + Open Trivia Database</small>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
